@@ -3,8 +3,14 @@
 > [!note]
 > My personal dotfiles are now on [retrozinndev/.config](https://github.com/retrozinndev/.config)
 
-This is the repository for the colorshell desktop shell, made for Hyprland with [TypeScript], [GTK4], [AGS], [Gnim], and some of the [Astal] libraries.
+> [!warning]
+> I(retrozinndev) am in the process rewriting the project in rust!
+> Take a look at the progress in [retrozinndev/colorshell-rs](https://github.com/retrozinndev/colorshell-rs). <br>
+> In the meantime, I'll be still maintaining the GJS version of the shell, so don't worry! <br>
+> I'll just be focusing more in the rewrite from now on, PRs are still welcome too!
 
+
+This is the repository for the colorshell desktop shell, made for Hyprland with [TypeScript], [GTK4], [AGS], [Gnim], and some of the [Astal] libraries. <br>
 It really took me a lot of time to make this, so please star the repo if you like it! :star:
 
 ## 🌄 Screenshots
