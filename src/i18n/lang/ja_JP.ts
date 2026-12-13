@@ -25,6 +25,7 @@ export default {
     
     close: "閉じる",
     kill: "強制終了",
+    password: "パスワード",
 
     media: {
         play: "再生",
@@ -99,7 +100,9 @@ export default {
             },
             network: {
                 title: "ネットワーク",
-                interface: "インターフェース"
+                interface: "インターフェース",
+                enter_password_for: "次のネットワークのパスワードを入力してください",
+                connection_error: "ネットワーク接続エラー"
             }
         }
     },
