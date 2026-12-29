@@ -83,7 +83,8 @@ export function getIconByAppName(appName: string): (string|undefined) {
 }
 
 export function getAppIcon(app: (string|AstalApps.Application)): (string|undefined) {
-    if(!app) return undefined;
+    if(app == null)
+        return undefined;
 
     if(typeof app === "string")
         return getIconByAppName(app);
@@ -100,7 +101,7 @@ export function getAppIcon(app: (string|AstalApps.Application)): (string|undefin
 export function getSymbolicIcon(app: (string|AstalApps.Application)): (string|undefined) {
     const icon = getAppIcon(app);
 
-    if(icon === undefined)
+    if(icon == null)
         return undefined;
 
     const commonSymbolic = `${icon}-symbolic`;
