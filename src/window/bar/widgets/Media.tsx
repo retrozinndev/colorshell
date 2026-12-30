@@ -61,6 +61,7 @@ export const Media = () =>
                         ).as(title => title ?? tr("media.no_title"))
                       } 
                       maxWidthChars={20} ellipsize={Pango.EllipsizeMode.END}
+                      singleLineMode
                     />
                     <Separator orientation={Gtk.Orientation.HORIZONTAL} size={1} margin={5}
                       alpha={.3} spacing={6} />
@@ -69,6 +70,7 @@ export const Media = () =>
                         ).as(artist => artist ?? tr("media.no_artist"))
                       } 
                       maxWidthChars={18} ellipsize={Pango.EllipsizeMode.END}
+                      singleLineMode
                     />
                 </Gtk.Box>}
             </With>

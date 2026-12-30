@@ -24,13 +24,13 @@ export const FocusedClient = () => {
           activateOnSingleClick>
 
             <Gtk.Button onClicked={() => {
-                focusedClient.get()?.kill();
+                focusedClient.peek()?.kill();
                 popover.popdown();
             }}>
                 <Adw.ButtonContent iconName="circle-crossed-symbolic" label={tr("kill")} />
             </Gtk.Button>
             <Gtk.Button onClicked={() => {
-                focusedClient.get()?.close()
+                focusedClient.peek()?.close()
                 popover.popdown();
             }}>
                 <Adw.ButtonContent iconName="window-close-symbolic" label={tr("close")} />
@@ -55,12 +55,14 @@ export const FocusedClient = () => {
                       ellipsize={Pango.EllipsizeMode.END} 
                       label={createBinding(focusedClient, "class")}
                       tooltipText={createBinding(focusedClient, "class")}
+                      singleLineMode
                     />
 
                     <Gtk.Label class={"title"} xalign={0} maxWidthChars={50} 
                       ellipsize={Pango.EllipsizeMode.END} 
                       label={createBinding(focusedClient, "title")}
                       tooltipText={createBinding(focusedClient, "title")}
+                      singleLineMode
                     />
                 </Gtk.Box>
             </Gtk.Box>}

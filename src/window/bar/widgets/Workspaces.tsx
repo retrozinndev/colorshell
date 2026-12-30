@@ -58,11 +58,11 @@ export const Workspaces = () => {
         <Gtk.Box class={"default-workspaces"} spacing={4}>
             <Gtk.EventControllerScroll flags={Gtk.EventControllerScrollFlags.VERTICAL}
               onScroll={(_, __, dy) => {
-                  const workspaces = defaultWorkspaces.get();
+                  const workspaces = defaultWorkspaces.peek();
                   if(workspaces.length <= 1)
                       return;
 
-                  const fwsIndex = workspaces.findIndex(ws => ws.id === focusedWorkspace.get()?.id) ?? 0;
+                  const fwsIndex = workspaces.findIndex(ws => ws.id === focusedWorkspace.peek()?.id) ?? 0;
                   const prevIndex = (fwsIndex - 1) < 0 ? (workspaces.length-1) : (fwsIndex-1);
                   const nextIndex = (fwsIndex + 1) > (workspaces.length-1) ? 0 : (fwsIndex+1);
 
@@ -116,7 +116,7 @@ export const Workspaces = () => {
                                   `${lastClient.class}: `
                               : ""
                           } ${lastClient.title}` : "" }`
-                      )} onClicked={() => focusedWorkspace.get()?.id !== ws.id && ws.focus()}>
+                      )} onClicked={() => focusedWorkspace.peek()?.id !== ws.id && ws.focus()}>
                         
                         <With value={createBinding(ws, "lastFocusedClient")}>
                             {(lastClient: Compositor.Client|null) => 
